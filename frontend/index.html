@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback Collector</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  
+  <header>
+    <h1> Feedback Collector</h1>
+  </header>
+
+
+  
+  <main>
+
+    <section class="form-section">
+
+      <h2>Submit Your Feedback</h2>
+
+      <label for="nameInput">Your Name:</label>
+      <input type="text" id="nameInput" placeholder="Enter your name" />
+
+      <label for="messageInput">Your Feedback:</label>
+      <textarea id="messageInput" placeholder="Write your feedback here..." rows="4"></textarea>
+
+      <button onclick="submitFeedback()">Submit Feedback</button>
+
+      <p id="statusMessage"></p>
+
+    </section>
+
+
+    <section class="list-section">
+
+      <h2>All Feedbacks</h2>
+
+      <div id="feedbackList"></div>
+
+    </section>
+
+  </main>
+
+
+  
+  <footer>
+    <p>Feedback Collector | Built with Node.js, Express & MongoDB</p>
+  </footer>
+
+
+  
+  <script src="script.js"></script>
+
+</body>
+</html>

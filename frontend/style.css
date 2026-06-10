@@ -1,0 +1,188 @@
+
+* {
+  box-sizing: border-box; /* padding/border included in width */
+  margin: 0;
+  padding: 0;
+}
+
+
+/* --- Body: the entire page background --- */
+body {
+  font-family: Arial, sans-serif; /* clean, readable font */
+  background-color: #f0f2f5;      /* light grey background */
+  color: #333;                    /* dark grey text */
+  min-height: 100vh;              /* at least full screen height */
+}
+
+
+header {
+  background-color: #6c63ff;  /* purple */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+
+main {
+  max-width: 700px;       /* don't stretch too wide on big screens */
+  margin: 30px auto;      /* center it horizontally */
+  padding: 0 20px;        /* space on left and right sides */
+  display: flex;
+  flex-direction: column; /* stack sections top to bottom */
+  gap: 30px;              /* space between sections */
+}
+
+
+.form-section,
+.list-section {
+  background-color: white;
+  border-radius: 10px;        /* rounded corners */
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* soft shadow */
+}
+
+
+.form-section h2,
+.list-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+  color: #444;
+}
+
+
+label {
+  display: block;         /* each label on its own line */
+  font-weight: bold;
+  margin-bottom: 5px;
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.form-section label:first-of-type {
+  margin-top: 0;
+}
+
+
+input[type="text"],
+textarea {
+  width: 100%;                          /* full width of the container */
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: Arial, sans-serif;       /* match the page font */
+  background-color: #fafafa;
+  transition: border-color 0.2s;        /* smooth color change on focus */
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #6c63ff;               /* purple border on focus */
+}
+
+textarea {
+  resize: vertical;   /* user can resize the textarea only up/down */
+}
+
+
+button {
+  display: block;             /* take its own line */
+  margin-top: 18px;
+  padding: 12px 28px;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;            /* show a hand cursor on hover */
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #574fd6; /* slightly darker purple on hover */
+}
+
+
+#statusMessage {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  min-height: 1.2em;         /* reserve space so layout doesn't jump */
+}
+
+.success {
+  color: #22c55e;  /* green */
+}
+
+.error {
+  color: #ef4444;  /* red */
+}
+
+
+.feedback-card {
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 14px;
+  background-color: #fafafa;
+}
+
+.feedback-card .card-name {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.feedback-card .card-message {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.feedback-card .card-date {
+  font-size: 0.78rem;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.feedback-card .delete-btn {
+  display: inline-block;       /* sit on same line as other inline elements */
+  margin-top: 0;
+  padding: 7px 16px;
+  background-color: white;
+  color: #ef4444;              /* red text */
+  border: 1.5px solid #ef4444;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.feedback-card .delete-btn:hover {
+  background-color: #ef4444;   /* red background on hover */
+  color: white;
+}
+
+
+#feedbackList p {
+  color: #aaa;
+  text-align: center;
+  font-size: 0.95rem;
+  padding: 20px 0;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+  font-size: 0.85rem;
+}
